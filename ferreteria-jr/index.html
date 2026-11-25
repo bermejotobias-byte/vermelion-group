@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFC21A">
+<title>Propuesta para Ferretería JR, por Vermelion Group</title>
+<meta name="description" content="Propuesta de diseño de Vermelion Group. No es la web oficial de Ferretería JR.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#datos">Ir a horarios y dirección</a>
+
+<header class="tope">
+  <a class="marca" href="#inicio">Ferretería JR</a>
+  <p class="estado" data-estado>Horarios</p>
+  <a class="enlace-tope" href="#datos">Horarios y dirección</a>
+</header>
+
+<main>
+<section class="escena" id="inicio" aria-label="Qué se rompió">
+  <div class="fijo">
+
+    <div class="capa c0" aria-hidden="true"><div class="palabra"><span>JR</span></div></div>
+    <div class="capa c1" aria-hidden="true"><div class="palabra"><span>SE</span> <span>AFLOJÓ</span></div></div>
+    <div class="capa c2" aria-hidden="true"><div class="palabra"><span>SE</span> <span>QUEMÓ</span></div></div>
+    <div class="capa c3" aria-hidden="true"><div class="palabra"><span>GOTEA</span></div></div>
+    <div class="capa c4" aria-hidden="true">
+      <div class="palabra"><span>HAY QUE</span> <span>PINTAR</span></div>
+      <div class="mano"><div class="palabra"><span>HAY QUE</span> <span>PINTAR</span></div></div>
+    </div>
+
+    <canvas id="lienzo" aria-hidden="true"></canvas>
+
+    <div class="texto t0">
+      <h1>Ferretería JR</h1>
+      <p class="lema">¿Qué se rompió? Contanos y te decimos si lo tenemos.</p>
+      <div class="fila">
+        <button class="boton" data-wa="Hola, JR. Necesito una mano con un arreglo.">Escribir por WhatsApp</button>
+        <p class="nota"><b>4,5</b><span>en Google<br>430 reseñas</span></p>
+      </div>
+      <p class="pista">Arrastrá para girarlo</p>
+    </div>
+
+    <div class="texto t1">
+      <h2 class="solo-lector">Se aflojó</h2>
+      <p class="lema">Armá el que te falta y mandanos la medida justa.</p>
+      <div class="medidas">
+        <fieldset><legend>Cabeza</legend><div data-grupo="cabeza"></div></fieldset>
+        <fieldset><legend>Diámetro</legend><div data-grupo="diametro"></div></fieldset>
+        <fieldset><legend>Largo</legend><div data-grupo="largo"></div></fieldset>
+      </div>
+      <div class="fila"><button class="boton" data-bulon>Preguntar por este</button>
+      <p class="medida" data-medida aria-live="polite"></p></div>
+    </div>
+
+    <div class="texto t2">
+      <h2 class="solo-lector">Se quemó</h2>
+      <p class="lema">Traé la lámpara vieja o decinos qué rosca tiene.</p>
+      <div class="fila"><button class="boton" data-wa="Hola, JR. Se me quemó una lámpara y busco el reemplazo. Rosca: ">Preguntar por una</button>
+      <button class="suave" data-accion="foco" aria-pressed="false">Prender</button></div>
+    </div>
+
+    <div class="texto t3">
+      <h2 class="solo-lector">Gotea</h2>
+      <p class="lema">Mandanos una foto de la canilla y vemos qué pieza lleva.</p>
+      <div class="fila"><button class="boton" data-wa="Hola, JR. Me gotea una canilla. Les mando una foto para ver qué pieza lleva.">Mandar la foto</button>
+      <button class="suave" data-accion="canilla" aria-pressed="false">Cerrar la canilla</button></div>
+    </div>
+
+    <div class="texto t4">
+      <h2 class="solo-lector">Hay que pintar</h2>
+      <p class="lema">Decinos cuántos metros son y si es adentro o afuera.</p>
+      <div class="fila"><button class="boton" data-wa="Hola, JR. Tengo que pintar. Son unos      metros, adentro / afuera.">Pedir precio</button>
+      <button class="suave" data-accion="pintar">Otra mano</button></div>
+    </div>
+
+    <ol class="puntos" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+  </div>
+</section>
+
+<section class="datos" id="datos">
+  <div class="cartel">
+    <p class="cartel-estado" data-estado-grande>Horarios</p>
+    <table class="horarios"><caption class="solo-lector">Horarios de atención</caption><tbody></tbody></table>
+  </div>
+  <div class="llegar">
+    <h2>Estrada 2515</h2>
+    <p>Villa Maipú, Partido de San Martín</p>
+    <div class="mapa"><iframe title="Mapa de Estrada 2515, Villa Maipú" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/maps?q=Estrada%202515%2C%20Villa%20Maip%C3%BA%2C%20Buenos%20Aires&z=16&output=embed"></iframe></div>
+    <div class="fila">
+      <a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Estrada%202515%2C%20Villa%20Maip%C3%BA%2C%20Buenos%20Aires">Cómo llegar</a>
+      <button class="suave" data-llamar>Llamar al 11 5356-1868</button>
+    </div>
+  </div>
+</section>
+
+<section class="fotos" aria-label="Fotos del local">
+  <figure><div>Foto del frente</div></figure>
+  <figure><div>Foto del mostrador</div></figure>
+  <figure><div>Foto de los estantes</div></figure>
+</section>
+
+<section class="pedido">
+  <h2>¿Qué estás buscando?</h2>
+  <form id="formulario">
+    <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+    <label>Qué necesitás<textarea name="pedido" rows="3" required placeholder="Ej.: una canilla de lavadero"></textarea></label>
+    <button class="boton">Mandar por WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p class="pie-marca">Ferretería JR</p>
+  <p>Estrada 2515, Villa Maipú<br>11 5356-1868</p>
+  <p>Propuesta de diseño hecha por Vermelion Group. No es la web oficial. Los botones no mandan nada.</p>
+</footer>
+
+<nav class="barra" aria-label="Contacto rápido">
+  <button data-llamar>Llamar</button>
+  <button data-wa="Hola, JR. Necesito una mano con un arreglo.">WhatsApp</button>
+</nav>
+
+<dialog id="aviso">
+  <p class="aviso-titulo"></p>
+  <blockquote></blockquote>
+  <p class="aviso-nota">Es una muestra: no se mandó nada. En la página publicada, esto abre directo en el teléfono.</p>
+  <form method="dialog"><button class="boton">Entendido</button></form>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
